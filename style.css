@@ -1,0 +1,348 @@
+/* ---------- For index.html ---------- */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  color: #333;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #f7f7f7;
+}
+
+header h1 {
+  margin: 0;
+  font-weight: normal;
+  color: #007acc;
+}
+header h1 a:hover {
+  text-decoration: underline; 
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #007acc;
+  font-weight: 600;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+#head {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #e8f4f1;
+}
+
+#head h2 {
+  font-size: 2.2em;
+  margin-bottom: 10px;
+  color: #2e8b57
+}
+
+#head p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+  color: #2e8b57
+}
+
+#head a {
+  background-color: #2e8b57;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+#head a:hover {
+  background-color: #007acc;
+}
+
+
+#features {
+  display: flex;
+   justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+#features article {
+  width: 260px;
+  text-align: center;
+  border: 1px solid #ddd;
+   order-radius: 10px;
+  padding: 20px;
+  background-color: #fafafa;
+  transition: transform 0.3s ease;
+}
+
+#features article:hover {
+  transform: translateY(-5px);
+}
+
+#features img {
+  width: 100%;
+   max-width: 180px;   
+  height: auto;
+  border-radius: 8px;
+}
+
+#features h3 {
+  margin-top: 15px;
+  color: #2e8b57;
+}
+
+#features p {
+  font-size: 0.95em;
+  margin: 10px 0 20px 0;
+}
+
+#features a {
+  display: inline-block;
+  padding: 8px 15px;
+  background-color: #007acc;
+  color: #fff;
+  text-decoration: none;
+border-radius: 5px;
+}
+
+#features a:hover {
+  background-color: #2e8b57;
+}
+
+/* ---------- About Section ---------- */
+#about {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #f2f2f2;
+}
+
+#about h2 {
+  color: #2e8b57;
+}
+
+#about p {
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  background-color: #f7f7f7;
+  padding: 20px;
+  font-size: 0.9em;
+}
+
+footer a {
+  color: #007acc;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+
+
+/* ------------------------------------------------------------------------------------------------- */
+/* ---------- For Contact.html ---------- */
+#contact {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 40px 30px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  text-align: center;
+}
+
+#contact h2 {
+  color: #2e8b57;
+  margin-bottom: 15px;
+}
+
+#contact p {
+  margin-bottom: 30px;
+  font-size: 1em;
+  color: #555;
+}
+
+/* Form Elements */
+form {
+  text-align: left;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1em;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* submit */
+button[type="submit"] {
+  display: inline-block;
+  background-color: #2e8b57;
+  color: white;
+  font-size: 1em;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #007acc;
+}
+
+
+/* ------------------------------------------------------------------------------------------------- */
+
+/* ----- Court.html ----- */
+#courts {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+#courts h2 {
+  color: #2e8b57;
+  margin-bottom: 10px;
+}
+
+#courts p {
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.court-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.court-card {
+  width: 260px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  background-color: #fafafa;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.court-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.court-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.court-card h3 {
+  color: #2e8b57;
+  margin-top: 10px;
+}
+
+.court-card p {
+  font-size: 0.9em;
+  margin: 10px 0 15px 0;
+  color: #444;
+}
+
+.court-card a {
+  display: inline-block;
+  padding: 8px 14px;
+  background-color: #007acc;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.court-card a:hover {
+  background-color: #2e8b57;
+}
+/* ----- zipcode ----- */
+.zip-search {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.zip-search form {
+  align-items: center;
+  gap: 10px;
+  background-color: #f9f9f9;
+  padding: 15px 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+    display: inline-flex;
+
+}
+
+.zip-search label {
+  font-weight: 600;
+  color: #333;
+}
+
+.zip-search input[type="text"] {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1em;
+  width: 120px;
+}
+
+.zip-search button {
+  background-color: #2e8b57;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 0.95em;
+  transition: background-color 0.3s ease;
+}
+
+.zip-search button:hover {
+  background-color: #007acc;
+}
