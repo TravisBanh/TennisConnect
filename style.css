@@ -437,7 +437,6 @@ button[type="submit"]:hover {
 }
 ----------------------------------------------------------------------------
 /* ---------- For lessons.html ---------- */
-/* ----- Lessons Page ----- */
 #lessons {
   text-align:center;
   padding:50px 20px;
@@ -569,4 +568,5 @@ button[type="submit"]:hover {
 #services li {
   margin-bottom: 12px;
 }
+
 
