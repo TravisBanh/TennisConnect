@@ -12,14 +12,15 @@
   <header>
     <h1><a href="index.html">TennisConnect</a></h1>
     <nav>
-      <ul>
+     <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="court.html">Find Courts</a></li>
         <li><a href="partners.html">Find Partners</a></li>
         <li><a href="lessons.html">Lessons</a></li>
+        <li><a href="tournaments.html">Tournaments</a></li>
+
         <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+      </ul>    </nav>
   </header>
 
   <!-- main -->
@@ -27,34 +28,48 @@
     <section id="courts">
       <h2>Find Tennis Courts Near You</h2>
       <p>Find courts in your city and nearby areas.</p>
-<div class="zip-search">
-  <form action="#" method="get">
-    <label for="zipcode">Enter Your Zip Code:</label>
-    <input type="text" id="zipcode" name="zipcode" placeholder="e.g. 02115" maxlength="5" required>
-    <button type="submit">Search</button>
-  </form>
-</div>
+
       <div class="court-grid">
         <article class="court-card">
           <img src="photos/bishop.jpg" alt="Bishop Field Tennis Courts">
           <h3>Bishop Field Tennis Courts</h3>
           <p>Surface: Hard | Location: Quincy, MA 02171</p>
           <a href="contact.html">Reserve Now</a>
+
+
+           <a 
+    href="https://www.google.com/maps/dir/?api=1&destination=Bishop+Field+Tennis+Courts+Quincy+MA"
+    target="_blank"
+    class="directions-btn">
+    Get Directions
+  </a>
         </article>
 
         <article class="court-card">
-          <img src="photos/quincytennis.jpg" alt="City of Quincy Public Tennis Courts">
-          <h3>City of Quincy Public Tennis Courts</h3>
+          <img src="photos/quincytennis.jpg" alt="City of Quincy Tennis Courts">
+          <h3>City of Quincy Tennis Courts</h3>
           <p>Surface: Hard | Location: Quincy, MA 02171</p>
           <a href="contact.html">Reserve Now</a>
+           <a 
+    href="https://www.google.com/maps/dir/?api=1&destination=Quincy+Public+Tennis+Courts+Quincy+MA"
+    target="_blank"
+    class="directions-btn">
+    Get Directions
+  </a>
         </article>
 
         <article class="court-card">
           <img src="photos/neponset.jpg" alt="Neponset Trail Park Tennis
  Courts">
-          <h3>Newton Public Courts</h3>
+          <h3>Neponset Trail Park Tennis Courts</h3>
           <p>Surface: Hard | Location: Boston, MA 02122</p>
           <a href="contact.html">Reserve Now</a>
+           <a 
+    href="https://www.google.com/maps/dir/?api=1&destination=Boston+MA+02122+Tennis+Courts"
+    target="_blank"
+    class="directions-btn">
+    Get Directions
+  </a>
         </article>
       </div>
     </section>
